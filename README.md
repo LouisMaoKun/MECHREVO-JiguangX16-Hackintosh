@@ -1,6 +1,6 @@
-# i7-12800HX + RTX 4070 Laptop · Hackintosh EFI
+# MECHREVO Jiguang X16 · Hackintosh EFI
 
-OpenCore EFI for running **macOS 15 Sequoia** on a 12th-gen Intel HX gaming laptop with an NVIDIA RTX 40-series discrete GPU.
+OpenCore EFI for running **macOS 15 Sequoia** on the MECHREVO 极光 X16 (firmware `GM6AR57C`) — a 12th-gen Intel HX gaming laptop with an NVIDIA RTX 40-series discrete GPU.
 
 **English** | [中文说明](README.zh-CN.md)
 

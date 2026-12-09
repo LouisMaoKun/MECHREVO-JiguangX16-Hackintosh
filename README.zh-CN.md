@@ -1,6 +1,6 @@
-# i7-12800HX + RTX 4070 Laptop · 黑苹果 EFI
+# 机械革命 极光 X16 · 黑苹果 EFI
 
-适用于 **macOS 15 Sequoia** 的 OpenCore 配置，硬件是 12 代 Intel HX 平台、NVIDIA RTX 40 系独显的游戏本。
+适用于 **macOS 15 Sequoia** 的 OpenCore 配置，对应机型是机械革命 极光 X16（固件 `GM6AR57C`），12 代 Intel HX 平台、NVIDIA RTX 40 系独显的游戏本。
 
 > **先把话说在前面**：这套 EFI 能装出**能开机、能出声、能日常用**的 macOS，但**不是**一台有图形加速的机器。RTX 40 系在 macOS 上没有驱动，i7-12800HX 的 UHD 770 核显在 HX 平台也不被支持，所以没有 Metal、没有硬件解码、没有 CUDA。别指望拿它剪片或打游戏。
 
