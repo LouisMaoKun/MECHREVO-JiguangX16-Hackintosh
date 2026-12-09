@@ -2,6 +2,8 @@
 
 OpenCore EFI for running **macOS 15 Sequoia** on a 12th-gen Intel HX gaming laptop with an NVIDIA RTX 40-series discrete GPU.
 
+**English** | [中文说明](README.zh-CN.md)
+
 > **Honest summary first**: this EFI gets a *bootable, audible, usable* macOS — but **not** a graphics-accelerated one. NVIDIA RTX 40 has no macOS driver and the UHD 770 iGPU is unsupported on Alder Lake-HX, so there is no Metal, no hardware video decode, no CUDA. Do not expect an editing or gaming machine.
 
 ---
@@ -101,6 +103,10 @@ sudo pmset -a disablesleep 1     # last resort: lid close no longer sleeps
 - 9 SSDTs: `EC`, `GPI0`, `MCHC`, `PLUG-ALT`, `RTCAWAC`, `SBUS`, `USB-Reset`, `USBX`, `XOSI`
 
 Third-party kexts remain under their own authors' licenses. This repository only collects them plus the configuration that makes them work on this specific laptop.
+
+## License
+
+Configuration files, ACPI tables and documentation in this repository are released under the [MIT License](LICENSE). The bundled kernel extensions and OpenCore binaries keep their upstream licenses — check each kext's `Info.plist` and its original repository before redistributing.
 
 ## Disclaimer
 
